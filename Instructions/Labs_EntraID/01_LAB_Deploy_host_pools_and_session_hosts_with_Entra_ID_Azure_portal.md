@@ -143,7 +143,7 @@ The main tasks for this exercise are as follows:
     |Virtual machine location|The name of the Azure region where you want to deploy your Azure Virtual Desktop environment|
     |Availability options|**No infrastructure redundancy required**|
     |Security type|**Trusted launch virtual machines**|
-    |Image|**Windows 11 Enterprise multi-session, Version 23H2 + Microsoft 365 Apps**|
+    |Image|**Windows 11 Enterprise multi-session, Version 25H2 + Microsoft 365 Apps**|
     |Virtual machine size|**Standard DC2s_v3**|
     |Number of VMs|**2**|
     |OS disk type|**Standard SSD**|
