@@ -73,12 +73,6 @@ Since none of these criteria apply to the lab computer, it is necessary to add `
     targetisaadjoined:i:1
     ```
 
-1. In the **RDP Properties** text box, remove the following string (if present) from the existing content (with its trailing semicolon character):
-
-    ```txt
-    enablerdsaadauth:i:value
-    ```
-
 1. On the **az140-21-hp1 \| RDP Properties** page, select **Save**.
 
 #### Task 2: Install Microsoft Remote Desktop client on a Windows 11 computer
