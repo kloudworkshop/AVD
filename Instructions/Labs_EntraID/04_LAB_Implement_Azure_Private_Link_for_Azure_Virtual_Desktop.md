@@ -296,7 +296,7 @@ The main tasks for this exercise are as follows:
     |Region|The name of the Azure region where you deployed your Azure Virtual Desktop environment|
     |Availability options|**No infrastructure redundancy required**|
     |Security type|**Standard**|
-    |Image|**Windows 11 Pro, version 24H2 - x64 Gen2**|
+    |Image|**Windows 11 Pro, version 25H2 - x64 Gen2**|
     |Size|**Standard DC2s_v3**|
     |Username|Any valid user name of your choice|
     |Password|Any valid password of your choice|
