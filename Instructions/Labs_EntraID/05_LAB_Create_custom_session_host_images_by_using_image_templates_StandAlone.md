@@ -111,35 +111,35 @@ The main tasks for this exercise are as follows:
 
 1. Run the following command to create the role definition of the new custom role including its assignable scope value and store it in the **$jsonContent** variable :
 
-    ```powershell
-    $jsonContent = @"
-    {
-    "Name": "Desktop Virtualization Image Creator",
-    "IsCustom": true,
-    "Description": "Create custom image templates for Azure Virtual Desktop images.",
-    "Permissions": [
-    {
-    "Actions": [
-    "Microsoft.Compute/galleries/read",
-    "Microsoft.Compute/galleries/images/read",
-    "Microsoft.Compute/galleries/images/versions/read",
-    "Microsoft.Compute/galleries/images/versions/write",
-    "Microsoft.Compute/images/read",
-    "Microsoft.Compute/images/write",
-    "Microsoft.Compute/images/delete"
-    ],
-    "NotActions": [],
-    "DataActions": [],
-    "NotDataActions": []
-    }
-    ],
-    "AssignableScopes": [
-    "/subscriptions/$subscriptionId",
-    "/subscriptions/$subscriptionId/resourceGroups/az140-15b-RG"
-    ]
-    }
-    "@
-    ```
+   ```powershell
+   $jsonContent = @"
+   {
+   "Name": "Desktop Virtualization Image Creator",
+   "IsCustom": true,
+   "Description": "Create custom image templates for Azure Virtual Desktop images.",
+   "Permissions": [
+   {
+   "Actions": [
+   "Microsoft.Compute/galleries/read",
+   "Microsoft.Compute/galleries/images/read",
+   "Microsoft.Compute/galleries/images/versions/read",
+   "Microsoft.Compute/galleries/images/versions/write",
+   "Microsoft.Compute/images/read",
+   "Microsoft.Compute/images/write",
+   "Microsoft.Compute/images/delete"
+   ],
+   "NotActions": [],
+   "DataActions": [],
+   "NotDataActions": []
+   }
+   ],
+   "AssignableScopes": [
+   "/subscriptions/$subscriptionId",
+   "/subscriptions/$subscriptionId/resourceGroups/az140-15b-RG"
+   ]
+   }
+   "@
+   ```
 >**Note** If this command does not run correctly, paste the content into notepad and remove any white spaces before the first and last line , then repaste in the cloudshell.
 
 1. Run the following command to store the content of the **$jsonContent** variable in a file named **CustomRole.json**:
@@ -207,7 +207,7 @@ The main tasks for this exercise are as follows:
     |OS state|**Generalized**|
     |Publisher|**MicrosoftWindowsDesktop**|
     |Offer|**Windows-11**|
-    |SKU|**win11-23h2-avd-m365**|
+    |SKU|**win11-25h2-avd-m365**|
 
     > **Note**: VM generation is automatically set to Gen2, because Gen 1 virtual machines are not supported with Trusted and Confidential security type.
 
@@ -241,7 +241,7 @@ The main tasks for this exercise are as follows:
     |Setting|Value|
     |---|---|
     |Source type|**Platform image (marketplace)**|
-    |Select image|**Windows 11 Enterprise multi-session, Version 23H2 + Microsoft 365 Apps**|
+    |Select image|**Windows 11 Enterprise multi-session, Version 25H2 + Microsoft 365 Apps**|
 
 1. On the **Distribution targets** tab of the **Create custom image template** page, specify the following settings (leave other settings with their default values) and select **Next**:
 
