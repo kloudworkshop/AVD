@@ -87,7 +87,7 @@ The main tasks for this exercise are as follows:
 
 10. Navigate back to the file share page.
 
-11. On the file share page click the + Classic file share button, on the basic tab enter the name **fxlogix**
+11. On the file share page click the + Classic file share button, on the basic tab enter the name **fslogix**
 
 12. On the backup tab clear the Enable backup tick up.
 
@@ -160,7 +160,7 @@ The main tasks for this exercise are as follows:
 2. Select the first VM that has a name starting SH1, under the Operations section select Run command, select RunPowerShellScript, enter and run the following command. Remove [Replace with your storage account name] and replace with your storage account name.
 
   ```powershell
-    $profilePath = "\\[Replace with your storage account name].file.core.windows.net\fxlogix\Profiles" 
+    $profilePath = "\\[Replace with your storage account name].file.core.windows.net\fslogix\Profiles" 
     Set-ItemProperty -Path "HKLM:\SOFTWARE\FSLogix\Profiles" -Name "VHDLocations" -Value $profilePath
     Set-ItemProperty -Path "HKLM:\SOFTWARE\FSLogix\Profiles" -Name "Enabled" -Value 1 -Type DWord
     Set-ItemProperty -Path "HKLM:\SOFTWARE\FSLogix\Profiles" -Name "DeleteLocalProfileWhenVHDShouldApply" -Value 1 -Type DWord
