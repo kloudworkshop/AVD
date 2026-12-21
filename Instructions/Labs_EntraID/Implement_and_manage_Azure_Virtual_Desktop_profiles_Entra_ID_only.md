@@ -99,11 +99,11 @@ The main tasks for this exercise are as follows:
 
 1. In the Azure portal, search for and select Microsoft Entra ID
 
-2. In Microsoft Entra ID under the Mange setion select App registrations, on the App registration blade section All appilcations, From the list select the storage account you created earlier.
+2. In Microsoft Entra ID under the Manage setion select App registrations, on the App registration blade section All appilcations, From the list select the storage account you created earlier.
 
-3. Under the Mange section select API permissions, click the Grant admin consent link and then select yes from the pop up window.
+3. Under the Manage section select API permissions, click the Grant admin consent link and then select yes from the pop up window.
 
-4. Navigate to Manifest under the Mange section, find the item '"tags": [],' normally line 28. Enter
+4. Navigate to Manifest under the Manage section, find the item '"tags": [],' normally line 28. Enter
    ```powershell
    "kdc_enable_cloud_group_sids"
    ```
