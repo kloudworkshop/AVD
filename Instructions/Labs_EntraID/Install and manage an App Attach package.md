@@ -128,8 +128,59 @@ The main tasks for this exercise are as follows:
  ```command line
     msixmgr.exe -Unpack -packagePath "C:\Allfiles\App Attach Lab\Firefox Setup 147.0.3.msix" -destination "C:\Allfiles\App Attach Lab\Firefox.vhdx" -applyACLs -create -fileType vhdx -rootDirectory apps
   ```
-3. Upload the newly created VHDx file to the AppAttach folder in the storage account.
 
+  >**Note**: Alter the paths as needed if you have not stored the course files in the AllFiles folder on the root of the C drive'
+
+1. Upload the newly created VHDx file to the AppAttach folder in the storage account.
+
+#### Task 6: Add the App Attach package to the AVD environment.
+
+ 1. In the Azure port navigate the the Azure Virtual Desktop, in the manage section select App Attach.
+
+ 1. In the App Attach section select the +Create, in the tab that opens in the Resoucre Group section select az140-21-RG and in the host pool select  az140-21-hp1, press next.
+
+1. In the storage account section select and choose the storage account that has the App Attach file share.
+
+1. In the file share choose the Firefox.vhdx file.
+
+1. In the MSIX Package section choose the default name.
+
+1. Enter a display name of 'Firefox'
+
+1. Change the radio buttons as follows then press next.
+
+   |Registration type|Register at login|
+   |State|Active|
+   |Health check status on failure|Need Assitance|
+
+1. On the assignments tab select +User and User Groups, pick both the AVD-DAG and the AVD-Remoteapp groups
+
+1. Press review and create and then create.
+
+> **Note**: This will atuomatically add the app to the desktop group you need to add the app the the App group to see it as a standalone app.
+
+1. In the Azure port navigate the the Azure Virtual Desktop, in the manage section select Application Groups.
+
+1. Select the az140-21-hp1-Office365-RAG group, under the manage section select applications, then select the +Add button.
+
+1. On the Basic tab for application fill in the following items and then click review+add and add.
+
+|Application source|App Attach|
+|Package|Firefox|
+|Application|App|
+|Application identifier|MozillaFirefox|
+|Display name|MozillaFirefox|
+
+  #### Task 7:Test the app.
+
+1. Access the remote desktop and the remote apps for User1 and User2, you should see Firefox as an app install on the desktop and a standalone item for the Firefox app for user 2 like the Word and Excel.
+
+
+> **Note** If you are not going straight onto the next lab run the following command to stop and deallocate the Azure VMs
+
+   ```powershell
+    Get-AzVM -ResourceGroup 'az140-21-RG' | Stop-AzVM -NoWait -Force
+   ```
 
 
   
