@@ -25,7 +25,7 @@ You need to create a file share in Azure to use with FXLogix for user profiles .
   
 After completing this lab:
 
-You have a Microsoft Azure subscription. You need to setup a file share and FXLogix to use with user profile.
+You have a Microsoft Azure subscription. Setup with a file share and FXLogix to use with user profile.
 
 ## Lab files
 
