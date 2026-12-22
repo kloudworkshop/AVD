@@ -5,7 +5,7 @@ lab:
 ---
 
 
-# Lab - Implement and manage Azure Virtual Desktop profiles (Entra ID only). This is a QA lab and may be removed or replaced when this course is updated
+# Lab - Lab: Install and manage an App Attach package (Entra ID only). This is a QA lab and may be removed or replaced when this course is updated
 # Student lab manual
 
 ## Lab dependencies
@@ -19,7 +19,7 @@ lab:
 
 ## Lab scenario
 
-You need to create a file share in Azure to use with FXLogix for user profiles .
+You need to create a file share in Azure to use with App Attach VHDx Files .
 
 ## Objectives
   
