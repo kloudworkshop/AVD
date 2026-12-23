@@ -1,7 +1,7 @@
 ---
 lab:
     title: 'Lab: Install and manage an App Attach package (Entra ID only)'
-    module: 'Module: Custom File share lab'
+    module: 'Module: Custom App Attach lab'
 ---
 
 
