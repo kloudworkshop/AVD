@@ -118,19 +118,19 @@ The main tasks for this exercise are as follows:
 
 1. Open a command prompt with admin privileges.
 
-1. Change to the directory C:\AllFiles\App Attacg Lab\msixmgr\x64 by using the CD command.
+1. Change to the directory C:\AllFiles\Labs\App Attacg Lab\msixmgr\x64 by using the CD command.
 
   ```command line
     CD\
   ```
 
  ```command line
-    CD AllFiles\App Attach Lab\msixmgr\x64
+    CD AllFiles\Labs\App Attach Lab\msixmgr\x64
   ```
  1. Run the following command the create a VHDx file from the MSIX.
  
  ```command line
-    msixmgr.exe -Unpack -packagePath "C:\Allfiles\App Attach Lab\Firefox Setup 147.0.3.msix" -destination "C:\Allfiles\App Attach Lab\Firefox.vhdx" -applyACLs -create -fileType vhdx -rootDirectory apps
+    msixmgr.exe -Unpack -packagePath "C:\Allfiles\Labs\App Attach Lab\Firefox Setup 147.0.3.msix" -destination "C:\Allfiles\Labs\App Attach Lab\Firefox.vhdx" -applyACLs -create -fileType vhdx -rootDirectory apps
   ```
 
   >**Note**: Alter the paths as needed if you have not stored the course files in the AllFiles folder on the root of the C drive'
