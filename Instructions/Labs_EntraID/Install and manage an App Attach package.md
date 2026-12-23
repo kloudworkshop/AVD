@@ -100,7 +100,7 @@ The main tasks for this exercise are as follows:
 1. Click next, on the members tab select members then Type 'Azure Virtual Desktop', select the Azure Virtual Desktop and then select.
 
 1. Press Review + assign twice to complete the task.
-
+  
 1 Repeat the task this time selecting 'Storage File Data SMB Share Contributor' and assigning it to all of the host PCs. ( Remember you will need to change the 'Assign access to' to  Managed identity before pressing select members)
 
 
@@ -120,25 +120,25 @@ The main tasks for this exercise are as follows:
 
 3. Change to the directory C:\AllFiles\Labs\App Attach Lab\msixmgr\x64 by using the CD command.
 
-  ```commandline
-    CD\
-  ```
+     ```commandline
+       CD\
+     ```
 
    
- ```commandline
-    CD AllFiles\Labs\App Attach Lab\msixmgr\x64
-  ```
+    ```commandline
+       CD AllFiles\Labs\App Attach Lab\msixmgr\x64
+     ```
 4.Run the following command the create a VHDx file from the MSIX.
  
- ```commandline
-    msixmgr.exe -Unpack -packagePath "C:\Allfiles\Labs\App Attach Lab\Firefox Setup 147.0.3.msix" -destination "C:\Allfiles\Labs\App Attach Lab\Firefox.vhdx" -applyACLs -create -fileType vhdx -rootDirectory apps
-  ```
+    ```commandline
+       msixmgr.exe -Unpack -packagePath "C:\Allfiles\Labs\App Attach Lab\Firefox Setup 147.0.3.msix" -destination "C:\Allfiles\Labs\App Attach Lab\Firefox.vhdx" -applyACLs -create -fileType vhdx -rootDirectory apps
+     ```
 
-    >  **Note**: Alter the paths as needed if you have not stored the course files in the AllFiles folder on the root of the C drive.
+       >  **Note**: Alter the paths as needed if you have not stored the course files in the AllFiles folder on the root of the C drive.
 
 5. Upload the newly created VHDx file to the AppAttach folder in the storage account.
 
-    > **Note**: The file is over 650 MB and will take a few minutes to upload.
+       > **Note**: The file is over 650 MB and will take a few minutes to upload.
 
 #### Task 6: Add the App Attach package to the AVD environment.
 
