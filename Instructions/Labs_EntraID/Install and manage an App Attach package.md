@@ -55,7 +55,7 @@ The main tasks for this exercise are as follows:
   ```powershell
     Get-AzVM -ResourceGroup 'az140-21-RG' | Start-AzVM
   ```
-#### Task 2: Create storage account anda file share.
+#### Task 2: Create storage account and a file share.
 
 1. In the Azure portal, search for and select Storage accounts and, on the Storage accounts blade, select + Create.
 
@@ -120,17 +120,17 @@ The main tasks for this exercise are as follows:
 
 1. Change to the directory C:\AllFiles\Labs\App Attacg Lab\msixmgr\x64 by using the CD command.
 
-  ```command line
+  ```commandline
     CD\
   ```
 
    
- ```command line
+ ```commandline
     CD AllFiles\Labs\App Attach Lab\msixmgr\x64
   ```
    Run the following command the create a VHDx file from the MSIX.
  
- ```command line
+ ```commandline
     msixmgr.exe -Unpack -packagePath "C:\Allfiles\Labs\App Attach Lab\Firefox Setup 147.0.3.msix" -destination "C:\Allfiles\Labs\App Attach Lab\Firefox.vhdx" -applyACLs -create -fileType vhdx -rootDirectory apps
   ```
 
