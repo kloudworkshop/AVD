@@ -116,14 +116,15 @@ The main tasks for this exercise are as follows:
 
 1. In the C:\Allfiles\App Attach Lab folder locate and then use the file explorer the extract the files for the msixmgr.zip file. This will create a msixmgr folder with a x64 and x86 folder.
 
-1. Open a command prompt with admin privileges.
+1. Once the files are extracted open a command prompt with admin privileges.
 
 1. Change to the directory C:\AllFiles\Labs\App Attacg Lab\msixmgr\x64 by using the CD command.
 
   ```command line
     CD\
   ```
-1.
+1. Change to the msixmgr folder.
+   
  ```command line
     CD AllFiles\Labs\App Attach Lab\msixmgr\x64
   ```
@@ -133,9 +134,11 @@ The main tasks for this exercise are as follows:
     msixmgr.exe -Unpack -packagePath "C:\Allfiles\Labs\App Attach Lab\Firefox Setup 147.0.3.msix" -destination "C:\Allfiles\Labs\App Attach Lab\Firefox.vhdx" -applyACLs -create -fileType vhdx -rootDirectory apps
   ```
 
-       > **Note**: Alter the paths as needed if you have not stored the course files in the AllFiles folder on the root of the C drive.
+    >  **Note**: Alter the paths as needed if you have not stored the course files in the AllFiles folder on the root of the C drive.
 
 1. Upload the newly created VHDx file to the AppAttach folder in the storage account.
+
+    > **Note**: The file is over 650 MB and will take a few minutes to upload.
 
 #### Task 6: Add the App Attach package to the AVD environment.
 
