@@ -150,7 +150,7 @@ The main tasks for this exercise are as follows:
 
 1. In the file share choose the Firefox.vhdx file.
 
-1. In the MSIX Package section choose the default name.
+1. In the MSIX Package section choose the default name from the dropdown menu.
 
 1. Enter a display name of 'Firefox'
 
@@ -160,7 +160,7 @@ The main tasks for this exercise are as follows:
    |State|Active|
    |Health check status on failure|Need Assitance|
 
-1. On the assignments tab select +User and User Groups, pick both the AVD-DAG and the AVD-Remoteapp groups
+1. On the assignments tab select +User and User Groups, pick both the AVD-DAG and the AVD-Remoteapp groups and press select.
 
 1. Press review and create and then create.
 
@@ -180,7 +180,7 @@ The main tasks for this exercise are as follows:
 
   #### Task 7:Test the app.
 
-1. Access the remote desktop and the remote apps for User1 and User2, you should see Firefox as an app install on the desktop and a standalone item for the Firefox app for user 2 like the Word and Excel.
+1. Access the remote desktop and the remote apps for User1 and User2, you should see Firefox as an installed app for User1 on the desktop and a standalone item for the Firefox app for User 2 like the Word and Excel.
 
 
 > **Note** If you are not going straight onto the next lab run the following command to stop and deallocate the Azure VMs
