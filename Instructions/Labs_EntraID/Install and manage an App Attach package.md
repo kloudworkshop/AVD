@@ -114,7 +114,7 @@ The main tasks for this exercise are as follows:
 
 #### Task 5: Extract the msixmgr files.
 
-1. In the C:\Allfiles\App Attach Lab folder locate and then use the file explorer the extract the files for the msixmgr.zip file. This will create a msixmgr folder with a x64 and x86 folder.
+1. In the C:\Allfiles\Labs\App Attach Lab folder locate and then use the file explorer the extract the files for the msixmgr.zip file. This will create a msixmgr folder with a x64 and x86 folder.
 
 2. Once the files are extracted open a command prompt with admin privileges.
 
