@@ -120,6 +120,8 @@ The main tasks for this exercise are as follows:
 
 3. Change to the directory C:\AllFiles\Labs\App Attach Lab\msixmgr\x64 by using the CD command.
 
+   > **Note**: Alter the paths as needed if you have not stored the course files in the AllFiles folder on the root of the C drive.
+
      ```commandline
        CD\
      ```
@@ -133,8 +135,8 @@ The main tasks for this exercise are as follows:
     ```commandline
        msixmgr.exe -Unpack -packagePath "C:\Allfiles\Labs\App Attach Lab\Firefox Setup 147.0.3.msix" -destination "C:\Allfiles\Labs\App Attach Lab\Firefox.vhdx" -applyACLs -create -fileType vhdx -rootDirectory apps
      ```
-
-    >  **Note**: Alter the paths as needed if you have not stored the course files in the AllFiles folder on the root of the C drive.
+     
+    
 
 5. Upload the newly created VHDx file to the AppAttach folder in the storage account.
 
