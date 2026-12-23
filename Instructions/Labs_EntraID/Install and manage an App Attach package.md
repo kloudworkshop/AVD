@@ -76,6 +76,8 @@ The main tasks for this exercise are as follows:
 
  1. Once the storage account is deployed click go to resource.
 
+ 1. Under the Data storage section select Classic file shares.
+
  1. On the file share page click the + Classic file share button, on the basic tab enter the name **appattach**
 
  1. On the backup tab clear the Enable backup tick up.
@@ -88,6 +90,8 @@ The main tasks for this exercise are as follows:
 #### Task 3: Setting permissions for AVD
 
 1. In the storage account select Access Control (IAM)
+
+>**Note**: This is at the storage account level not the share level.
 
 1. Select +Add and then Add role assignment.
 
@@ -106,7 +110,7 @@ The main tasks for this exercise are as follows:
 
 1.  From the lab computer, start a web browser, navigate to the [Firefox MSIX Download](https://download-installer.cdn.mozilla.net/pub/firefox/releases/147.0.3/win64/multi/Firefox%20Setup%20147.0.3.msix). 
 
-1. Save to file to the App Attach Lab folder
+1. Save to file to the App Attach Lab folder in the AllFiles folder.
 
 #### Task 5: Extract the msixmsr files.
 
