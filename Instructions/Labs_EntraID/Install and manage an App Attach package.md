@@ -123,7 +123,7 @@ The main tasks for this exercise are as follows:
   ```command line
     CD\
   ```
-
+1.
  ```command line
     CD AllFiles\Labs\App Attach Lab\msixmgr\x64
   ```
