@@ -134,11 +134,11 @@ The main tasks for this exercise are as follows:
        msixmgr.exe -Unpack -packagePath "C:\Allfiles\Labs\App Attach Lab\Firefox Setup 147.0.3.msix" -destination "C:\Allfiles\Labs\App Attach Lab\Firefox.vhdx" -applyACLs -create -fileType vhdx -rootDirectory apps
      ```
 
-       >  **Note**: Alter the paths as needed if you have not stored the course files in the AllFiles folder on the root of the C drive.
+    >  **Note**: Alter the paths as needed if you have not stored the course files in the AllFiles folder on the root of the C drive.
 
 5. Upload the newly created VHDx file to the AppAttach folder in the storage account.
 
-       > **Note**: The file is over 650 MB and will take a few minutes to upload.
+    > **Note**: The file is over 650 MB and will take a few minutes to upload.
 
 #### Task 6: Add the App Attach package to the AVD environment.
 
