@@ -128,8 +128,7 @@ The main tasks for this exercise are as follows:
  ```command line
     CD AllFiles\Labs\App Attach Lab\msixmgr\x64
   ```
-  
- 1. Run the following command the create a VHDx file from the MSIX.
+   Run the following command the create a VHDx file from the MSIX.
  
  ```command line
     msixmgr.exe -Unpack -packagePath "C:\Allfiles\Labs\App Attach Lab\Firefox Setup 147.0.3.msix" -destination "C:\Allfiles\Labs\App Attach Lab\Firefox.vhdx" -applyACLs -create -fileType vhdx -rootDirectory apps
