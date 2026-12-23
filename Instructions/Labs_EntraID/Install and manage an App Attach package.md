@@ -123,11 +123,12 @@ The main tasks for this exercise are as follows:
   ```command line
     CD\
   ```
-1. Change to the msixmgr folder.
+
    
  ```command line
     CD AllFiles\Labs\App Attach Lab\msixmgr\x64
   ```
+  
  1. Run the following command the create a VHDx file from the MSIX.
  
  ```command line
