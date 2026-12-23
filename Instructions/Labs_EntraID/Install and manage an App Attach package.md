@@ -112,13 +112,13 @@ The main tasks for this exercise are as follows:
 
 1. Save to file to the App Attach Lab folder in the AllFiles folder.
 
-#### Task 5: Extract the msixmsr files.
+#### Task 5: Extract the msixmgr files.
 
 1. In the C:\Allfiles\App Attach Lab folder locate and then use the file explorer the extract the files for the msixmgr.zip file. This will create a msixmgr folder with a x64 and x86 folder.
 
 1. Once the files are extracted open a command prompt with admin privileges.
 
-1. Change to the directory C:\AllFiles\Labs\App Attacg Lab\msixmgr\x64 by using the CD command.
+1. Change to the directory C:\AllFiles\Labs\App Attach Lab\msixmgr\x64 by using the CD command.
 
   ```commandline
     CD\
@@ -142,9 +142,9 @@ The main tasks for this exercise are as follows:
 
 #### Task 6: Add the App Attach package to the AVD environment.
 
- 1. In the Azure port navigate the the Azure Virtual Desktop, in the manage section select App Attach.
+ 1. In the Azure port navigate to Azure Virtual Desktop, in the manage section select App Attach.
 
- 1. In the App Attach section select the +Create, in the tab that opens in the Resoucre Group section select az140-21-RG and in the host pool select  az140-21-hp1, press next.
+ 1. In the App Attach section select the +Create, in the tab that opens in the Resource Group section select az140-21-RG and in the host pool select  az140-21-hp1, press next.
 
 1. In the storage account section select and choose the storage account that has the App Attach file share.
 
@@ -164,9 +164,9 @@ The main tasks for this exercise are as follows:
 
 1. Press review and create and then create.
 
-> **Note**: This will atuomatically add the app to the desktop group you need to add the app the the App group to see it as a standalone app.
+> **Note**: This will automatically add the app to the desktop group you need to add the app to the App group to see it as a standalone app.
 
-1. In the Azure port navigate the the Azure Virtual Desktop, in the manage section select Application Groups.
+1. In the Azure port navigate to Azure Virtual Desktop, in the manage section select Application Groups.
 
 1. Select the az140-21-hp1-Office365-RAG group, under the manage section select applications, then select the +Add button.
 
