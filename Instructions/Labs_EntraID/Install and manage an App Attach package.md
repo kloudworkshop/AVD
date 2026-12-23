@@ -91,7 +91,7 @@ The main tasks for this exercise are as follows:
 
 1. In the storage account select Access Control (IAM)
 
->**Note**: This is at the storage account level not the share level.
+    > **Note**: This is at the storage account level not the share level.
 
 1. Select +Add and then Add role assignment.
 
@@ -133,7 +133,7 @@ The main tasks for this exercise are as follows:
     msixmgr.exe -Unpack -packagePath "C:\Allfiles\Labs\App Attach Lab\Firefox Setup 147.0.3.msix" -destination "C:\Allfiles\Labs\App Attach Lab\Firefox.vhdx" -applyACLs -create -fileType vhdx -rootDirectory apps
   ```
 
-  > **Note**: Alter the paths as needed if you have not stored the course files in the AllFiles folder on the root of the C drive'
+       > **Note**: Alter the paths as needed if you have not stored the course files in the AllFiles folder on the root of the C drive.
 
 1. Upload the newly created VHDx file to the AppAttach folder in the storage account.
 
