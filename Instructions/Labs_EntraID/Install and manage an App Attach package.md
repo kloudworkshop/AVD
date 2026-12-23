@@ -29,7 +29,7 @@ You have a Microsoft Azure subscription. Setup with a file share and App Attach.
 
 ## Lab files
 
-- None
+msixmgr.zip
 
 ## Instructions
 
